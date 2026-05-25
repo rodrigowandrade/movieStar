@@ -1,0 +1,1 @@
+{"version":2,"defects":{"VerifyTokenTest::testVerifyTokenWithValidData":8,"VerifyEmailTest::testfindByEmail":5},"times":{"VerifyTokenTest::testVerifyToken":0.001,"VerifyTokenTest::testVerifyTokenWithValidData":0.696,"VerifyEmailTest::testfindByEmail":0.019}}
